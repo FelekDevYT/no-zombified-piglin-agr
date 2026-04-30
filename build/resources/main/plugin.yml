@@ -1,0 +1,6 @@
+name: antipigzombyagr
+version: '1.0-SNAPSHOT'
+main: me.felek.antipigzombyagr.Antipigzombyagr
+api-version: '1.21'
+authors: [ FelekDevYT ]
+description: Open new world for you - fela's world
